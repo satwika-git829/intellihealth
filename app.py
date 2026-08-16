@@ -1,4 +1,9 @@
 # pyrefly: ignore [missing-import]
+import sys
+import os
+# Force root path insertion to fix Streamlit Cloud import errors
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+
 import streamlit as st
 import plotly.graph_objects as go
 import pandas as pd
