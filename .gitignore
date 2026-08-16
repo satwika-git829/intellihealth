@@ -1,0 +1,20 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit config / cache
+.streamlit/
+.gemini/
+
+# OS specific
+.DS_Store
+Thumbs.db
